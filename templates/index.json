@@ -15,7 +15,7 @@
         "slide_ABYpiw": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Black_Friday_Cyber_Monday_Banner_1920x800_4ddc0bfa-52d8-43fd-900d-cb644b661ac4.png",
+            "image": "shopify://shop_images/Black_Friday_Extended_Sale_Hero_Banner.png",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -50,9 +50,8 @@
         },
         "slide_CWzkHg": {
           "type": "slide",
-          "disabled": true,
           "settings": {
-            "image": "shopify://shop_images/Fresh_Water_Bold_Flavor_2400x1000_0903f4ff-7723-4eb2-9675-a1eed20b3a0a.webp",
+            "image": "shopify://shop_images/Gifts-for-Every-Budget-Website-Banner-2400x1000.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -69,6 +68,7 @@
         },
         "slide_gC9ePc": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Luxury_Prayer_Shawls_2400x1000_8ed933ef-246d-4b25-b666-38925408b3a6.webp",
             "heading": "",
