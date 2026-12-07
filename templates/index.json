@@ -17,7 +17,7 @@
           "settings": {
             "image": "shopify://shop_images/Holiday_gift_bundles_banner.png",
             "heading": "",
-            "heading_size": "h1",
+            "heading_size": "hxl",
             "subheading": "",
             "button_label": "",
             "link": "shopify://collections/collections-holiday-gift-bundles",
