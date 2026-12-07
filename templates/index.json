@@ -12,15 +12,15 @@
     "slideshow_xz6dgG": {
       "type": "slideshow",
       "blocks": {
-        "slide_ABYpiw": {
+        "slide_CWzkHg": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Black_Friday_Extended_Sale_Hero_Banner.png",
+            "image": "shopify://shop_images/Gifts-for-Every-Budget-Website-Banner-2400x1000.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
             "button_label": "",
-            "link": "shopify://collections/black-friday-gift-bundles",
+            "link": "shopify://pages/gifts-by-price",
             "button_style_secondary": false,
             "box_align": "middle-center",
             "show_text_box": false,
@@ -39,24 +39,6 @@
             "subheading": "",
             "button_label": "",
             "link": "shopify://collections/holiday-hanukkah",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
-        "slide_CWzkHg": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Gifts-for-Every-Budget-Website-Banner-2400x1000.jpg",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify://pages/gifts-by-price",
             "button_style_secondary": false,
             "box_align": "middle-center",
             "show_text_box": false,
@@ -105,9 +87,8 @@
         }
       },
       "block_order": [
-        "slide_ABYpiw",
-        "slide_paYK8P",
         "slide_CWzkHg",
+        "slide_paYK8P",
         "slide_gC9ePc",
         "slide_YG9grP"
       ],
