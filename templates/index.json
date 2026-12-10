@@ -15,7 +15,7 @@
         "slide_hpmqbm": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Holiday_gift_bundles_banner.png",
+            "image": "shopify://shop_images/Holiday_Gift_Bundles.png",
             "heading": "",
             "heading_size": "hxl",
             "subheading": "",
@@ -48,24 +48,6 @@
             "text_alignment_mobile": "center"
           }
         },
-        "slide_paYK8P": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Hanukkah-Deals-Beige-2400x1000.png",
-            "heading": "",
-            "heading_size": "hxl",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify://collections/holiday-hanukkah",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
         "slide_gC9ePc": {
           "type": "slide",
           "settings": {
@@ -75,6 +57,24 @@
             "subheading": "",
             "button_label": "",
             "link": "shopify://collections/judaica-prayer-shawls",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_paYK8P": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Hanukkah-Deals-Beige-2400x1000.png",
+            "heading": "",
+            "heading_size": "hxl",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/holiday-hanukkah",
             "button_style_secondary": false,
             "box_align": "middle-center",
             "show_text_box": false,
@@ -106,8 +106,8 @@
       "block_order": [
         "slide_hpmqbm",
         "slide_CWzkHg",
-        "slide_paYK8P",
         "slide_gC9ePc",
+        "slide_paYK8P",
         "slide_YG9grP"
       ],
       "settings": {
