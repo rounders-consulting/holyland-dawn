@@ -66,24 +66,6 @@
             "text_alignment_mobile": "center"
           }
         },
-        "slide_paYK8P": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Hanukkah-Deals-Beige-2400x1000.png",
-            "heading": "",
-            "heading_size": "hxl",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify://collections/holiday-hanukkah",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
         "slide_YG9grP": {
           "type": "slide",
           "settings": {
@@ -107,7 +89,6 @@
         "slide_hpmqbm",
         "slide_CWzkHg",
         "slide_gC9ePc",
-        "slide_paYK8P",
         "slide_YG9grP"
       ],
       "settings": {
