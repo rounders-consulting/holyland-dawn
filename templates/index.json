@@ -38,7 +38,7 @@
             "heading_size": "h1",
             "subheading": "",
             "button_label": "",
-            "link": "shopify://pages/gifts-by-price",
+            "link": "shopify://pages/deals-by-price",
             "button_style_secondary": false,
             "box_align": "middle-center",
             "show_text_box": false,
@@ -151,7 +151,7 @@
             "title": "",
             "text": "<p>Find thoughtful Christian gifts from $10 to under $20, including prayer shawls, Hebrew books, Judaica, mugs and meaningful gifts inspired by Israel.</p>",
             "link_label": "Shop Gifts under $20",
-            "link": "shopify://collections/gifts-under-20"
+            "link": "shopify://collections/deals-under-20"
           }
         },
         "column_iibYag": {
@@ -161,7 +161,7 @@
             "title": "",
             "text": "<p>Discover meaningful Christian gifts under $50. Shop Bibles, shofars, Judaica, jewelry, prayer shawls and thoughtful gifts from the Holy Land.</p>",
             "link_label": "Shop Gifts under $50",
-            "link": "shopify://collections/gifts-under-50"
+            "link": "shopify://collections/deals-under-50"
           }
         },
         "column_Qiiwx7": {
@@ -213,14 +213,14 @@
         "featured_collection_PgrrpR": {
           "type": "featured_collection",
           "settings": {
-            "collection": "gifts-under-20",
+            "collection": "deals-under-20",
             "collection_title": ""
           }
         },
         "featured_collection_4Hek7F": {
           "type": "featured_collection",
           "settings": {
-            "collection": "gifts-under-50",
+            "collection": "deals-under-50",
             "collection_title": ""
           }
         },
