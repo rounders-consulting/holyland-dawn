@@ -141,7 +141,7 @@
             "title": "",
             "text": "<p>Shop meaningful gifts under $10, including scripture gifts, bookmarks, olive wood keepsakes, soaps and more. Affordable gifts inspired by the Holy Land.</p>",
             "link_label": "Shop Gifts under $10",
-            "link": "shopify://collections/gifts-under-10"
+            "link": "shopify://collections/deals-under-10"
           }
         },
         "column_zUfXdX": {
@@ -206,7 +206,7 @@
         "featured_collection_mtfY6a": {
           "type": "featured_collection",
           "settings": {
-            "collection": "gifts-under-10",
+            "collection": "deals-under-10",
             "collection_title": "<strong>GIFTS UNDER $10</strong>"
           }
         },
