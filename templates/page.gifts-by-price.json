@@ -23,9 +23,9 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Mediterranean_Olive-Themed_Gift_Display.png",
-            "title": "Gifts Under $10",
-            "text": "<p>Discover meaningful little gifts, keepsakes, stocking stuffers, and faith-inspired treasures for thoughtful giving.</p>",
-            "link_label": "Shop Gifts Under $10",
+            "title": "Under $10",
+            "text": "<p>Big value at small prices! Discover affordable favorites, everyday essentials and unique finds for under $10.</p>",
+            "link_label": "Shop Deals Under $10",
             "link": "shopify://collections/deals-under-10"
           }
         },
@@ -33,9 +33,9 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Mediterranean_Faith_Gift_Set_Display.png",
-            "title": "Gifts Under $20",
-            "text": "<p>Find meaningful gifts for friends, family, teachers, groups, and more—all at an easy-to-give price for thoughtful occasions.</p>",
-            "link_label": "Shop Gifts Under $20",
+            "title": "Under $20",
+            "text": "<p>Make your budget go further with customer favorites, faith-inspired products and distinctive finds at affordable prices.</p>",
+            "link_label": "Shop Deals Under $20",
             "link": "shopify://collections/deals-under-20"
           }
         },
@@ -43,9 +43,9 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Jerusalem-Inspired_Jewish_Still_Life.png",
-            "title": "Gifts Under $50",
-            "text": "<p>Explore special gifts from the Holy Land, including Judaica, books, home décor, jewelry, and gifts of faith for meaningful giving.</p>",
-            "link_label": "Shop Gifts Under $50",
+            "title": "Under $50",
+            "text": "<p>Discover even more value with a wide selection of Judaica, books, prayer shawls and other customer favorites.</p>",
+            "link_label": "Shop Deals Under $50",
             "link": "shopify://collections/deals-under-50"
           }
         },
@@ -53,9 +53,9 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Complete_Jewish_Bible_Judaica_Gift_Set.png",
-            "title": "Gifts Under $100",
-            "text": "<p>Browse distinctive Holy Land gifts for meaningful occasions, special celebrations, and memorable giving.</p>",
-            "link_label": "Shop Gifts Under $100",
+            "title": "Under $100",
+            "text": "<p>Exceptional finds at exceptional prices. Explore beautiful jewelry, shofars, Bibles and more without stretching your budget.</p>",
+            "link_label": "Shop Deals Under $100",
             "link": "shopify://collections/gifts-under-100"
           }
         }
