@@ -171,7 +171,7 @@
             "title": "",
             "text": "<p>Shop meaningful Christian gifts over $50 and under $100, including shofars, jewelry, Bibles, menorahs and distinctive gifts inspired by the Holy Land.</p>",
             "link_label": "Shop Gifts under $100",
-            "link": "shopify://collections/gifts-under-100"
+            "link": "shopify://collections/deals-under-100"
           }
         }
       },
@@ -227,7 +227,7 @@
         "featured_collection_BB9NAB": {
           "type": "featured_collection",
           "settings": {
-            "collection": "gifts-under-100",
+            "collection": "deals-under-100",
             "collection_title": ""
           }
         }
