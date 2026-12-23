@@ -12,24 +12,6 @@
     "slideshow_xz6dgG": {
       "type": "slideshow",
       "blocks": {
-        "slide_hpmqbm": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Holiday_Gift_Bundles-optimized.jpg",
-            "heading": "",
-            "heading_size": "hxl",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify://collections/collections-holiday-gift-bundles",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "scheme-1",
-            "text_alignment_mobile": "center"
-          }
-        },
         "slide_CWzkHg": {
           "type": "slide",
           "settings": {
@@ -39,6 +21,24 @@
             "subheading": "",
             "button_label": "",
             "link": "shopify://pages/deals-by-price",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "scheme-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_hpmqbm": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Holiday_Gift_Bundles-optimized.jpg",
+            "heading": "",
+            "heading_size": "hxl",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/collections-holiday-gift-bundles",
             "button_style_secondary": false,
             "box_align": "middle-center",
             "show_text_box": false,
@@ -86,8 +86,8 @@
         }
       },
       "block_order": [
-        "slide_hpmqbm",
         "slide_CWzkHg",
+        "slide_hpmqbm",
         "slide_gC9ePc",
         "slide_YG9grP"
       ],
