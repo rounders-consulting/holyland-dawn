@@ -22,7 +22,7 @@
         "column_Uiz6qn": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Mediterranean_Olive-Themed_Gift_Display.png",
+            "image": "shopify://shop_images/HLMP-Deals-Under-10.webp",
             "title": "Under $10",
             "text": "<p>Big value at small prices! Discover affordable favorites, everyday essentials and unique finds for under $10.</p>",
             "link_label": "Shop Deals Under $10",
@@ -32,7 +32,7 @@
         "column_nDq67M": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Mediterranean_Faith_Gift_Set_Display.png",
+            "image": "shopify://shop_images/HLMP-Deals-Under-20.webp",
             "title": "Under $20",
             "text": "<p>Make your budget go further with customer favorites, faith-inspired products and distinctive finds at affordable prices.</p>",
             "link_label": "Shop Deals Under $20",
@@ -42,7 +42,7 @@
         "column_JAwqrL": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Jerusalem-Inspired_Jewish_Still_Life.png",
+            "image": "shopify://shop_images/HLMP-Deals-Under-50.webp",
             "title": "Under $50",
             "text": "<p>Discover even more value with a wide selection of Judaica, books, prayer shawls and other customer favorites.</p>",
             "link_label": "Shop Deals Under $50",
@@ -52,7 +52,7 @@
         "column_eeYhCj": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/Complete_Jewish_Bible_Judaica_Gift_Set.png",
+            "image": "shopify://shop_images/HLMP-Deals-Under-100.webp",
             "title": "Under $100",
             "text": "<p>Exceptional finds at exceptional prices. Explore beautiful jewelry, shofars, Bibles and more without stretching your budget.</p>",
             "link_label": "Shop Deals Under $100",
